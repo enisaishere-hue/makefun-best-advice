@@ -27,6 +27,8 @@ LINE = (
     "trial that asks for your card."
 )
 
+# Verified by running main.py: entry.txt holds this 93-character line
+# plus one trailing newline (94 bytes), inside the bounty gate of 1..200.
 MAX_CHARS = 200
 
 
